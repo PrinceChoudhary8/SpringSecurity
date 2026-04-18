@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AuthFlow icon">
+  <defs>
+    <linearGradient id="afg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="12" fill="url(#afg)"/>
+  <path d="M32 16c-7.2 0-13 5.8-13 13v5.2c0 .6.4 1 1 1h24c.6 0 1-.4 1-1V29c0-7.2-5.8-13-13-13zm-9 13c0-5 4-9 9-9s9 4 9 9v2.2H23V29z" fill="#fff"/>
+  <rect x="18" y="31.2" width="28" height="18.8" rx="4" fill="#fff"/>
+  <circle cx="32" cy="40.5" r="3" fill="#2563eb"/>
+  <rect x="30.8" y="43.5" width="2.4" height="4.8" rx="1.2" fill="#2563eb"/>
+</svg>
